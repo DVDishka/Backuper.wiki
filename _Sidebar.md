@@ -1,10 +1,8 @@
-## 🧭 Navigation 🧭
-
-### [🏠 Home](Home)
+### [🏠 Home 🏠](Home)
 
 ---
 
-### [⚙️ Configuration](Configuration)
+### [⚙️ Configuration ⚙️](Configuration)
 * [📦 Storages Section](Storages-Section-Configuration)
   * [💻 Local Storage](Local-Storage-Configuration)
   * [🌐 FTP Storage](FTP-Storage-Configuration)
@@ -13,8 +11,8 @@
 
 ---
 
-### [💻 Commands](Commands)
+### [💻 Commands 💻](Commands)
 
 ---
 
-### [🔐 Permissions System](Permissions-System)
+### [🔐 Permissions System 🔐](Permissions-System)
