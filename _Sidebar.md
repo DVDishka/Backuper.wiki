@@ -4,7 +4,7 @@
 
 ### [⚙️ Configuration ⚙️](Configuration)
 * [[🔧 Config|Configuration]]
-  * [[📦 Storages Section|Storages-Section]]
+  * [[📦 Storages Section|Storages-Section-Configuration]]
     * [[💻 Local Storage|Local-Storage]]
     * [[🌐 FTP Storage|FTP-Storage]]
     * [[🔒 SFTP Storage|SFTP-Storage]
