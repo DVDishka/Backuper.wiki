@@ -3,16 +3,16 @@
 ---
 
 ### [⚙️ Configuration ⚙️](Configuration)
-* [📦 Storages Section](Storages-Section-Configuration)
-  * [💻 Local Storage](Local-Storage-Configuration)
-  * [🌐 FTP Storage](FTP-Storage-Configuration)
-  * [🔒 SFTP Storage](SFTP-Storage-Configuration)
-  * [☁️ Google Drive Storage](Google-Drive-Storage-Configuration)
+* [[📦 Storages Section|Storages-Section]]
+  * [[💻 Local Storage|Local-Storage]]
+  * [[🌐 FTP Storage|FTP-Storage]]
+  * [[🔒 SFTP Storage|SFTP-Storage]]
+  * [[☁️ Google Drive Storage|Google-Drive-Storage]]
 
 ---
 
-### [💻 Commands 💻](Commands)
+### [[💻 Commands 💻|Commands]]
 
 ---
 
-### [🔐 Permissions System 🔐](Permissions-System)
+### [[🔐 Permissions System 🔐|Permissions-System]]
