@@ -3,11 +3,12 @@
 ---
 
 ### [⚙️ Configuration ⚙️](Configuration)
-* [[📦 Storages Section|Storages-Section-Configuration]]
-  * [[💻 Local Storage|Local-Storage]]
-  * [[🌐 FTP Storage|FTP-Storage]]
-  * [[🔒 SFTP Storage|SFTP-Storage]]
-  * [[☁️ Google Drive Storage|Google-Drive-Storage]]
+* [[🔧 Config|Configuration]]
+  * [[📦 Storages Section|Storages-Section-Configuration]]
+    * [[💻 Local Storage|Local-Storage-Configuration]]
+    * [[🌐 FTP Storage|FTP-Storage-Configuration]]
+    * [[🔒 SFTP Storage|SFTP-Storage-Configuration]]
+    * [[☁️ Google Drive Storage|Google-Drive-Storage-Configuration]]
 
 ---
 
